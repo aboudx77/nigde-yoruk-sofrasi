@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <circle cx="50" cy="50" r="46" fill="#801414" stroke="#D97706" stroke-width="3"/>
+  <circle cx="50" cy="50" r="41" fill="none" stroke="#FAF7F2" stroke-width="1" stroke-dasharray="2,2"/>
+  <!-- Crossed utensils / sac motif -->
+  <path d="M32 68 L68 32" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M68 68 L32 32" stroke="#FAF7F2" stroke-width="4" stroke-linecap="round"/>
+  <!-- Central flame / sun -->
+  <circle cx="50" cy="50" r="8" fill="#D97706"/>
+  <circle cx="50" cy="50" r="4" fill="#FAF7F2"/>
+</svg>
